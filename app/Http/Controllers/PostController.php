@@ -19,6 +19,8 @@ class PostController extends Controller
             'title' => $request->input('title'),
             'body' => $request->input('body'),
         ]);
-        return back();
+        // $request->session()->flash('message', '保存しました');
+        // return back();
+        return back()->with('message', '保存しました');
     }
 }
