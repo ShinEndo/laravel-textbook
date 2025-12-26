@@ -15,10 +15,12 @@ class PostController extends Controller
     //
     public function store(Request $request)
     {
-        $post = Post::create([
-            'title' => $request->input('title'),
-            'body' => $request->input('body'),
+        $validated = $request->validate([
+            'title' => 'required|max:255',
+            'body' => 'required|max:400',
         ]);
+        $post = Post::create($validated);
+        
         // $request->session()->flash('message', '保存しました');
         // return back();
         return back()->with('message', '保存しました');
