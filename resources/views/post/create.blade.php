@@ -1,7 +1,8 @@
 <x-layouts.app>
   <div class="max-w7xl mx-auto px-6">
     <h2 class="font-semibold text-xl text-gray-600 leading-tight">フォーム</h2>
-    <form>
+    <form method="POST" action="{{ route('post.store') }}">
+      @csrf
       <div class="mt-8">
         <div class="w-full flex flex-col">
           <label class="mb-2 font-bold text-lg text-gray-900" for="title">タイトル</label>
