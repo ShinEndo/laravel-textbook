@@ -12,4 +12,13 @@ class PostController extends Controller
     {
         return view('post.create');
     }
+    //
+    public function store(Request $request)
+    {
+        $post = Post::create([
+            'title' => $request->input('title'),
+            'body' => $request->input('body'),
+        ]);
+        return back();
+    }
 }
