@@ -4,12 +4,16 @@ use App\Livewire\Settings\Appearance;
 use App\Livewire\Settings\Password;
 use App\Livewire\Settings\Profile;
 use App\Livewire\Settings\TwoFactor;
+use App\Http\Controllers\TestController;
 use Illuminate\Support\Facades\Route;
 use Laravel\Fortify\Features;
+use PHPUnit\Metadata\Test;
 
 Route::get('/', function () {
     return view('welcome');
 })->name('home');
+
+Route::get('/test', [TestController::class, 'test'])->name('test');
 
 Route::view('dashboard', 'dashboard')
     ->middleware(['auth', 'verified'])
