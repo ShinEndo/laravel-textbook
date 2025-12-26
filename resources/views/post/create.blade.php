@@ -11,7 +11,7 @@
           <label class="mb-2 font-bold text-lg text-gray-900" for="body">本文</label>
           <textarea class="border border-gray-300 p-3 rounded-lg mb-4" name="body" id="body" rows="5"></textarea>
         </div>
-        <flux:button type="submit" variant="primary" class="bg-blue-500 text-white font-bold py-2 px-4 rounded-lg hover:bg-blue-700 transition duration-300">送信する</flux:button>
+        <flux:button type="submit" variant="primary" class="w-full cursor-pointer transition-opacity duration-300 hover:opacity-70">送信する</flux:button>
       </div>
     </form>
   </div>
