@@ -9,6 +9,12 @@
       <div class="mt-6 p-6 bg-white rounded-2xl shadow-md border border-gray-200">
         <div class="mt-4 p-4">
           <p class="text-lg font-semibold text-black">{{ $post->title }}</p>
+          <div class="text-right">
+            <a href="{{ route('post.edit', $post) }}">
+              <flux:button variant="primary" class="cursor-pointer">編集</flux:button>
+              
+            </a>
+          </div>
           <hr class="w-full">
           <p class="mt-4 whitespace-pre-line text-black">{{ $post->body }}</p>
           <div class="flex justify-end w-full text-sm font-semibold">
