@@ -22,6 +22,7 @@ class PostController extends Controller
     //
     public function store(Request $request)
     {
+
         $validated = $request->validate([
             'title' => 'required|max:255',
             'body' => 'required|max:400',
