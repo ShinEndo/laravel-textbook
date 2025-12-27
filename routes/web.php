@@ -46,4 +46,5 @@ Route::middleware(['auth','admin'])->group(function () {
     Route::post('post/store', [PostController::class, 'store'])->name('post.store');
     Route::get('post/{post}/edit', [PostController::class, 'edit'])->name('post.edit');
     Route::patch('post/{post}',[PostController::class, 'update'])->name('post.update');
+    Route::delete('post/{post}', [PostController::class, 'destroy'])->name('post.destroy');
 });
