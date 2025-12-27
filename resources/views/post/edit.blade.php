@@ -1,11 +1,7 @@
 <x-layouts.app>
     <div class="max-w-7xl mx-auto px-6">
       <h2 class="font-semibold text-xl leading-tight">個別表示</h2>
-      @if(session('message'))
-      <div class="text-red-600 font-bold">
-        {{ session('message') }}
-      </div>
-      @endif
+      <x-message :message="session('message')" />
       <form method="POST" action="{{ route('post.update', $post) }}">
         @csrf
         @method('PATCH')

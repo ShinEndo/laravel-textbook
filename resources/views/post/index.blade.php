@@ -1,11 +1,7 @@
 <x-layouts.app>
   <div class="max-w-7xl mx-auto px-6">
     <h2 class="font-semibold text-xl leading-tight">一覧表示</h2>
-    @if(session('message'))
-      <div class="bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded relative my-4" role="alert">
-        <span class="block sm:inline">{{ session('message') }}</span>
-      </div>
-    @endif
+    <x-message :message="session('message')" />
     <div class="mx-auto px-6">
       @foreach ($posts as $post)
         <div class="mt-6 p-6 bg-white rounded-2xl shadow-md border border-gray-200">

@@ -1,11 +1,7 @@
 <x-layouts.app>
   <div class="max-w7xl mx-auto px-6">
     <h2 class="font-semibold text-xl leading-tight">フォーム</h2>
-    @if(session('message'))
-      <div class="bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded relative my-4" role="alert">
-        <span class="block sm:inline">{{ session('message') }}</span>
-      </div>
-    @endif
+    <x-message :message="session('message')" />
     <form method="POST" action="{{ route('post.store') }}">
       @csrf
       <div class="mt-8">
